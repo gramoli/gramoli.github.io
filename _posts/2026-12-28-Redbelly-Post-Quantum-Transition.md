@@ -103,9 +103,9 @@ throughput, therefore more research is needed to understand how to minimise this
 The same gap appears on the privacy side, replacing a privacy-preserving proof system, while keeping proofs small enough to verify on-chain, 
 remains an open one.
 
-### A new ARC Linkage project with the University of Sydney
+### A new research project with the University of Sydney
 
-Redbelly Network and the University of Sydney have been awarded an Australian Research Council Linkage Project, Enabling Privacy in 
+Redbelly Network and the University of Sydney have been awarded an Australian Research Council Linkage Project entitled Enabling Privacy in 
 Accountable Blockchain Technology (LP260100837), running from 2027 to 2029, to work on the privacy half of that gap. The Chief Investigator 
 is Dr Sri AravindaKrishnan Thyagarajan of the School of Computer Science, whose field is privacy-enhancing cryptography and post-quantum 
 security and the Partner Investigator is the Founder and Chief Science Officer of Redbelly Network.
