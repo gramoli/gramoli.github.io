@@ -98,8 +98,8 @@ remains an open question.
 Redbelly Network and the University of Sydney have been awarded an Australian Research Council Linkage Project entitled *Enabling Privacy in 
 Accountable Blockchain Technology* (LP260100837), running from 2027 to 2029, to work on the privacy half of that gap. The Chief Investigator 
 is Dr Sri AravindaKrishnan Thyagarajan of the School of Computer Science, expert in post-quantum 
-security [8](https://dl.acm.org/doi/10.1007/978-3-031-15979-4_4) and privacy-enhancing cryptography [9](https://dl.acm.org/doi/10.1145/3548606.3560637), and the Partner Investigator is the Founder and Chief Science Officer of Redbelly Network, who invented the first accountable 
-consensus solution, that he later made scalable [10](https://gramoli.github.io/pubs/2026-Scalable-Accountability.pdf).
+security [[8]](https://dl.acm.org/doi/10.1007/978-3-031-15979-4_4) and privacy-enhancing cryptography [[9]](https://dl.acm.org/doi/10.1145/3548606.3560637), and the Partner Investigator is the Founder and Chief Science Officer of Redbelly Network, who invented the first accountable 
+consensus solution, that he later made scalable [[10]](https://gramoli.github.io/pubs/2026-Scalable-Accountability.pdf).
 
 The problem the project tackles is to obfuscate the sender key, the recipient key and the transfer amounts with post-quantum cryptography. That is enough to de-anonymise a user and value their holdings, which is the step that precedes a wrench attack: in 2025 there were some 158,000 theft incidents attributable to poor privacy guarantees, with at least 80,000 victims.
 
