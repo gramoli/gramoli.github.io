@@ -120,19 +120,19 @@ privacy is vital.
 
 ### References
 
-[1] Anthropic, announcement of the lattice cryptography results, 30 November 2026. https://x.com/AnthropicAI/status/2127538548119339339
+[1] Anthropic, announcement of the lattice cryptography results, 30 November 2026. [https://x.com/AnthropicAI/status/2127538548119339339](https://x.com/AnthropicAI/status/2127538548119339339)
 
-[2] National Security Agency, NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect Nation. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+[2] National Security Agency, NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect Nation. [https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 
-[3] Australian Signals Directorate, AI and the future of cryptography. https://www.cyber.gov.au/blog/ai-and-the-future-of-cryptography
+[3] Australian Signals Directorate, AI and the future of cryptography. [https://www.cyber.gov.au/blog/ai-and-the-future-of-cryptography](https://www.cyber.gov.au/blog/ai-and-the-future-of-cryptography)
 
-[4] Australian Signals Directorate, Acting now on post-quantum cryptography. https://www.cyber.gov.au/blog/acting-now-on-post-quantum-cryptography
+[4] Australian Signals Directorate, Acting now on post-quantum cryptography. [https://www.cyber.gov.au/blog/acting-now-on-post-quantum-cryptography](https://www.cyber.gov.au/blog/acting-now-on-post-quantum-cryptography)
 
-[5] Australian Signals Directorate, Information Security Manual. https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/ism
+[5] Australian Signals Directorate, Information Security Manual. [https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/ism](https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/ism)
 
-[6] Australian Signals Directorate, Planning for post-quantum cryptography. https://www.cyber.gov.au/resources-business-and-government/governance-and-user-education/governance/planning-post-quantum-cryptography
+[6] Australian Signals Directorate, Planning for post-quantum cryptography. [https://www.cyber.gov.au/resources-business-and-government/governance-and-user-education/governance/planning-post-quantum-cryptography](https://www.cyber.gov.au/resources-business-and-government/governance-and-user-education/governance/planning-post-quantum-cryptography)
 
-[7] Trail of Bits, Answering your questions about Anthropic's lattice cryptography results. https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
+[7] Trail of Bits, Answering your questions about Anthropic's lattice cryptography results. [https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/](https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/)
 
 [8] Martin R. Albrecht, Valerio Cini, Russell W. F. Lai, Giulio Malavolta, and Sri AravindaKrishnan
 Thyagarajan. [Lattice-based snarks: Publicly verifiable, preprocessing, and recursively composable:
